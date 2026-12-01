@@ -28,7 +28,7 @@ Der aktuelle produktive Live-Stand ist v5.7.4. Er startet schreibgeschützt, hat
 
 ### v5.7.4 – aktueller Live-Stand
 
-Der produktive/aktuelle Live-Stand laut Nutzer ist v5.7.4. Er startet im Schreibschutzmodus und gilt als funktional für den bestehenden Ablauf. Zen-Integration ist in diesem Stand noch nicht vorhanden; Sprache und persönliche Einstellungen werden nicht dauerhaft gespeichert. Deshalb ist v5.7.4 der Stabilitäts- und Funktionsbaseline, nicht die neueste Testversion.
+v5.7.4 war die erste Version, die schreibgeschützt startet. Der Nutzer korrigiert die frühere Einordnung: Diese Version ist fehlerhaft; sie darf nicht als stabile oder funktionale Baseline gelten. Der Schreibschutz war neu gegenüber den Vorgängerversionen. Der Nutzer vermutet, dass die Sprachpersistenz bei v5.7.4 schlicht nicht getestet wurde; ob die Sprache dort gespeichert wird, ist daher offen und nicht als Fehler belegt. Nach jetzigem Kenntnisstand hat v5.7.4 keine Zen-Integration. Die davorliegenden Versionen starteten nicht schreibgeschützt. Ursache und genaue Fehler von v5.7.4 müssen anhand der SSD/Versionsdateien und Tests ermittelt werden.
 
 ### v5.8.1 – Referenzkandidat, noch weiter zu verifizieren
 
