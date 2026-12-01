@@ -11,7 +11,7 @@ Der damalige Stand in den Dokumenten vom 2026-05-29 beschreibt diesen Ablauf:
 
 Debian Live → HardwareCheck → Image-/Zielauswahl → Handoff → Acronis/Cyber Restore → Windows-Postinstall.
 
-Die aktuelle Zielrichtung ist breiter: ein robustes Live-System, das Magic Image und die weiteren Werkzeuge (HardwareCheck und CompactCheck) direkt starten und zwischen ihnen wechseln kann. Es soll Zen-Konfigurationen herunterladen, Images auf der separaten Images-Partition finden und installieren, und persönliche Einstellungen wie Sprache dauerhaft speichern. Die Live-Umgebung soll dabei möglichst robust und unveränderlich bleiben, während genau definierte Nutzerdaten persistent geschrieben werden.
+Der aktuelle produktive Live-Stand ist v5.7.4. Er startet schreibgeschützt, hat noch keine Zen-Integration und speichert Sprache bzw. persönliche Einstellungen nicht dauerhaft. Die neueren Stände v5.7.3 test und v5.8.1 sind separate Testversionen. Das Entwicklungsziel ist ein robustes Live-System, das Magic Image und die weiteren Werkzeuge (HardwareCheck und CompactCheck) direkt starten und zwischen ihnen wechseln kann. Es soll Zen-Konfigurationen herunterladen, Images auf der separaten Images-Partition finden und installieren, und persönliche Einstellungen wie Sprache dauerhaft speichern. Die Live-Umgebung soll dabei möglichst robust und unveränderlich bleiben, während genau definierte Nutzerdaten persistent geschrieben werden.
 
 ## Leitplanken
 
@@ -25,6 +25,10 @@ Die aktuelle Zielrichtung ist breiter: ein robustes Live-System, das Magic Image
 - Vor Änderungen an physischen Datenträgern Gerät, Modell, Seriennummer und Rolle der SSD eindeutig prüfen.
 
 ## Versions- und Teststand laut Nutzerberichten
+
+### v5.7.4 – aktueller Live-Stand
+
+Der produktive/aktuelle Live-Stand laut Nutzer ist v5.7.4. Er startet im Schreibschutzmodus und gilt als funktional für den bestehenden Ablauf. Zen-Integration ist in diesem Stand noch nicht vorhanden; Sprache und persönliche Einstellungen werden nicht dauerhaft gespeichert. Deshalb ist v5.7.4 der Stabilitäts- und Funktionsbaseline, nicht die neueste Testversion.
 
 ### v5.8.1 – Referenzkandidat, noch weiter zu verifizieren
 
