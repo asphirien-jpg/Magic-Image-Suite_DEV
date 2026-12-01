@@ -1,6 +1,6 @@
 # Quickstart fuer neuen Chat
 
-> **Aktueller Stand (2026-12-01):** Das Projekt hat sich seit dieser historischen Übergabe weiterentwickelt. Bitte zuerst [UEBERGABE_NEUER_CHAT_2026-12-01.md](UEBERGABE_NEUER_CHAT_2026-12-01.md) lesen. Das Ziel ist jetzt Magic Image als eigenständiger Debian-Live-Installer mit Zen-Config-Downloads, persistenten Einstellungen und Wechsel zwischen Magic Image, HardwareCheck und CompactCheck. Diese Datei und die Acronis-Unterlagen darunter dokumentieren den früheren Projektstand und bleiben als Historie erhalten.
+> **Aktueller Stand (2026-12-01):** Das Projekt hat sich seit dieser historischen Übergabe weiterentwickelt. Bitte zuerst [UEBERGABE_NEUER_CHAT_2026-12-01.md](UEBERGABE_NEUER_CHAT_2026-12-01.md) lesen. Der aktuelle Live-Stand ist v5.7.4: schreibgeschützt, ohne Zen-Integration und ohne dauerhafte Speicherung von Sprache/persönlichen Einstellungen. v5.7.3 test und v5.8.1 sind separate Teststände. Entwicklungsziel ist ein eigenständiger Debian-Live-Installer mit Zen-Config-Downloads, persistenten Einstellungen und Wechsel zwischen Magic Image, HardwareCheck und CompactCheck. Diese Datei und die Acronis-Unterlagen darunter dokumentieren den früheren Projektstand und bleiben als Historie erhalten.
 
 Stand: 2026-05-29
 
