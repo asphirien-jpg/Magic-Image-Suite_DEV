@@ -1,6 +1,6 @@
 # Magic Image Suite DEV
 
-> **Hinweis zum Stand:** Die Inhalte darunter dokumentieren den historischen Projektstand vom 2026-05-29 (HardwareCheck → Acronis/Cyber). Sie sind nicht der aktuelle Stand der SSD-Versionen. Für Versionsstatus, Testbeobachtungen und die heutige Zielrichtung zuerst [die Übergabe vom 2026-12-01](docs/UEBERGABE_NEUER_CHAT_2026-12-01.md) lesen. Laut Nutzer war v5.7.4 die erste schreibgeschützte, aber fehlerhafte Version; ihre Sprachpersistenz ist ungetestet. Das Repo enthält derzeit keinen Quellcode der aktuellen v5.7.x-/v5.8.x-Installer.
+> **Hinweis zum Stand:** Die Inhalte darunter dokumentieren den historischen Projektstand vom 2026-05-29 (HardwareCheck → Acronis/Cyber). Sie sind nicht der aktuelle Stand der SSD-Versionen. Für Versionsstatus, Testbeobachtungen und die heutige Zielrichtung zuerst [die Übergabe vom 2026-12-01](docs/UEBERGABE_NEUER_CHAT_2026-12-01.md) lesen. Der [QEMU-/Zen-Teststand vom 2026-12-03](docs/TESTSTAND_2026-12-03_QEMU_ZEN.md) dokumentiert den jüngsten Realtest. Laut Nutzer war v5.7.4 die erste schreibgeschützte, aber fehlerhafte Version; ihre Sprachpersistenz ist ungetestet. Das Repo enthält derzeit keinen Quellcode der aktuellen v5.7.x-/v5.8.x-Installer.
 
 Dieses Repository ist das Uebergabe- und Entwicklungsprotokoll fuer den aktuellen Ablauf:
 
