@@ -20,3 +20,10 @@ Bei einem früheren Realtest war die Images-Partition unter Windows als prüfbed
 Die allgemeine Startdatei ist lokal `virtual-linux-lab/vm/Magic-Image-Test-VM.exe`. Sie bietet einen Overlay-Modus und für die verifizierte Testkopie einen Realtest mit echter Schreibwirkung auf der Images-Partition. Vor und nach einem einzelnen Download den NTFS-Dirty-Status festhalten, im Gast den Mount-Typ und die Optionen sowie Rückgabecodes von Remount, `sync` und `umount` protokollieren und regulär herunterfahren. So lässt sich eingrenzen, ob das Flag beim Schreiben, beim erneuten Nur-Lesen-Mount oder beim Beenden entsteht.
 
 Ein einzelner sauberer Lauf ist noch keine Freigabe für weitere Anwender-SSDs. Vor einer Vervielfältigung die gewünschte Referenzkopie eindeutig identifizieren und ihre Boot- und Runtime-Dateien sowie Partitionen anhand von Hashes prüfen.
+
+## Manueller Realtest am 2026-12-03
+
+- Vor dem Start war die Images-Partition sauber; die Config 8085 fehlte im kanonischen Ordner. Zen protokollierte um 08:49:10 eine atomare Aktualisierung der 8085.
+- QEMU zeigte danach einen schwarzen Bildschirm mit `[Stopped]`; das Fenster-X war im Realmodus gesperrt. Der Gast ließ sich über QMP nur für rund 30 ms fortsetzen und stoppte erneut. Das QEMU-Startprotokoll enthielt wiederholt `WHPX: Unexpected VP exit code 4`. Die Blockabfrage meldete für Quell- und Zielmedium keinen I/O-Fehler. Die genaue Ursache des Hypervisor-Stopps ist noch offen.
+- Der bereits gestoppte QEMU-Prozess wurde über QMP beendet. Das Startskript brachte die Testkopie wieder online. Die Images-Partition war danach **nicht** als prüfbedürftig markiert; `#configs/8085` enthielt 54 Dateien. Das virtuelle Zielabbild bestand `qemu-img check`. Ein abgeschlossener Windows-Start wurde in diesem Lauf nicht bestätigt.
+- Der lokale allgemeine Starter wurde angepasst: Bei QMP-Status `paused` bietet ein erneuter Klick nach Warnung das Beenden über QMP an. Diese Starteränderung wurde kompiliert, aber der neue Dialog ist noch nicht in einem weiteren hängenden VM-Lauf erprobt.
